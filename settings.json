@@ -1,0 +1,19 @@
+{
+  "log_channel_id": null,
+  "anti_spam": {
+    "enabled": true,
+    "messages_threshold": 5,
+    "per_seconds": 6,
+    "penalty": "mute",
+    "mute_seconds": 300
+  },
+  "anti_raid": {
+    "enabled": true,
+    "join_threshold": 6,
+    "per_seconds": 8,
+    "action": "lock_roles"
+  },
+  "invite_block": {
+    "enabled": true
+  }
+}
